@@ -1,0 +1,21 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# External datasets, weights, and local run outputs
+data/
+models/
+results*/
+rerun*/
+run_*/
+edited/
+records/
+scores/
+measured.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
